@@ -3,7 +3,7 @@ name: common-development
 description: Common rules for code development that apply across all project types (libraries, CLI tools, services, etc.). Covers development workflow, requirements clarity, bug-fix workflow, logging, coding style, testing discipline, version management, and commit conventions.
 metadata:
   author: vsirotin
-  version: "1.6"
+  version: "1.7"
 ---
 
 # 1. Common workflow rules
@@ -30,6 +30,13 @@ State shows the current status of the step, e.g. "Not Started", "In Progress", o
 ## 1.3 Post-task checklist
 
 After completing a task that makes essential changes, apply the [post-task](../post-task/SKILL.md) skill (version bump, release notes, commit text proposal).
+
+## 1.4 Changing issues
+
+An issue in the tracker is a record: its title and its text stay as they were written.
+
+- **Add, do not rewrite.** Extensions, decisions, results and dropped items go into **comments**. Do not edit the text of an issue and do not rename it. The only change to the text is ticking the box of a done item.
+- **Replace, do not re-concept.** When a sub-task grows bigger than its issue, or the concept of an issue changes, create a **new issue** that explains the work in detail and carries over every open item of the old one. Then close the old issue with a comment that names the new issue as its replacement.
 
 # 2. Common Development Rules
 

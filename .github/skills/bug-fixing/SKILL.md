@@ -3,7 +3,7 @@ name: bug-fixing
 description: TDD-based workflow for fixing bugs and defects. Use when investigating, reproducing, and resolving reported issues or unexpected behavior.
 metadata:
   author: vsirotin
-  version: "1.5"
+  version: "1.6"
 ---
 
 # Bug-Fixing Workflow (TDD)
@@ -42,7 +42,7 @@ When the cause or the fix of a bug spans this project and its partner projects (
 3. **Dependent issues in the partner projects.** One issue per partner project that has to change, including the test project when the bug qualifies for integration tests (step 6). Each refers to the root issue, describes only its own part and has its own task list.
 4. **Link them in the tracker, not only in the text.** Make the dependent issues sub-issues of the root issue, and add a "blocked by" dependency on the issues whose results they need. Links across repositories of the same owner work. On GitHub both are set through the REST API, which takes the numeric issue id, not the issue number.
 5. **Work in dependency order.** First the leading project (it provides the contract), then the projects that use it, the test project last. If a partner project has unfinished or uncommitted work, ask the user before starting there.
-6. **Keep the issues current.** Reference the issue in the release notes and the commit text (`Refs <owner>/<repo>#<n>`; a closing keyword only if the user wants issues closed by commits). When a project's part is done, tick its task list and add a comment with the version, the checks that ran and what is left; when nothing is left, close the issue (step 1).
+6. **Keep the issues current.** Reference the issue in the release notes and the commit text (`Refs <owner>/<repo>#<n>`; a closing keyword only if the user wants issues closed by commits). When a project's part is done, tick its task list and add a comment with the version, the checks that ran and what is left; when nothing is left, close the issue (step 1). Changes to an issue follow [common-development](../common-development/SKILL.md) §1.4: comments instead of edits, a new issue instead of a re-concept.
 
 Practical hints: check the login and the labels of each repository before creating issues; write long issue texts to a temporary file and pass the file (avoids shell quoting problems with backticks and `$`).
 

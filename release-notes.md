@@ -1,5 +1,8 @@
 # Release notes
 
+## Version: 0.4.5 build 19
+doc: common-development 1.7, feature-development 1.4, bug-fixing 1.6: new §1.4 "Changing issues": the title and the text of an issue stay as written (only the box of a done item is ticked); extensions, decisions and dropped items go into comments; when a sub-task outgrows its issue or its concept changes, a new issue explains the work in detail and carries over every open item, and the old issue is closed with a comment naming its replacement.
+
 ## Version: 0.4.4 build 18
 doc: post-task 1.6: Rule 4 "Record manual deployment steps" no longer prescribes the entry format (title, precondition, a checkbox per stage); an entry follows the format defined in the header of the group's file, concrete for the deployer (exact command, data files prepared by the agent), and entries of a done deployment stay as history.
 
