@@ -1,5 +1,8 @@
 # Release notes
 
+## Version: 0.5.0 build 20
+feat: new skill drawio-diagrams (version 1.0): draw.io diagrams of Markdown documents; preliminaries (the VS Code extension Draw.io Integration hediet.vscode-drawio must be installed, how to check it, the user installs it), the white background rectangle under the whole drawing (first cell after the default layer, default style, margin of 10 px, enlarged with the drawing) so that the exported PNG stays readable in a dark view, export of the PNG next to the source and its embedding in the document. To be extended.
+
 ## Version: 0.4.5 build 19
 doc: common-development 1.7, feature-development 1.4, bug-fixing 1.6: new §1.4 "Changing issues": the title and the text of an issue stay as written (only the box of a done item is ticked); extensions, decisions and dropped items go into comments; when a sub-task outgrows its issue or its concept changes, a new issue explains the work in detail and carries over every open item, and the old issue is closed with a comment naming its replacement.
 
