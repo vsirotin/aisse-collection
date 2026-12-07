@@ -1,5 +1,8 @@
 # Release notes
 
+## Version: 0.6.0 build 22
+feat: new skill issue-writing (version 1.0): rules and templates for new issues. General rules (written for a reader who was not in the conversation, title = symptom or outcome, one issue per problem, observation apart from explanation with conclusions marked confirmed or assumed, versions of all participating systems, code locations without line numbers, minimal and masked evidence, tasks as a checklist). Bug template: problem with severity (critical, major, minor) and its consequences, steps to reproduce with preconditions and the behaviour of external systems as steps of their own, optional evidence, expected behaviour per step with its source and open decisions, cause with version, task with failing test, acceptance and the integration-test candidate. Feature template: goal, current state, testable requirements with out of scope, optional design notes, acceptance criteria, task in the order of the feature-development workflow. common-development 1.8: §1.4 names the skill for new issues; bug-fixing 1.8: refers to it, its practical hints for creating issues moved there.
+
 ## Version: 0.5.1 build 21
 doc: bug-fixing 1.7: step 6 also checks whether the fix resolves a known deviation listed by the partner test project; if so, the report names it and the linked issue of the test project gets a comment (its tagged test fails and is updated there).
 
