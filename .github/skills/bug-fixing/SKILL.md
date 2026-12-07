@@ -3,7 +3,7 @@ name: bug-fixing
 description: TDD-based workflow for fixing bugs and defects. Use when investigating, reproducing, and resolving reported issues or unexpected behavior.
 metadata:
   author: vsirotin
-  version: "1.6"
+  version: "1.7"
 ---
 
 # Bug-Fixing Workflow (TDD)
@@ -30,6 +30,8 @@ When fixing a bug, always follow this order:
    - no existing integration test covers it.
 
    Prefer extending an existing integration test to adding a new one. If the bug qualifies, find its place in the test structure of that project (its test catalog or category layout) and propose the entry to the user in the report. Do not change the partner project without the user's consent; when changing it, follow its own rules.
+
+   If the partner test project lists known deviations (behaviour of this project that its tests assert although it differs from the specification), check whether the fix resolves one. If so, name it in the report and comment on the linked issue of the test project: its tagged test will fail and has to be updated there.
 
 7. **Report the result** — Document the fix, including the proposal of step 6 if there is one. If issues were created or updated (see "Bugs across several projects"), list them as links so the user can open them in the browser or the IDE.
 

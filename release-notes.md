@@ -1,5 +1,8 @@
 # Release notes
 
+## Version: 0.5.1 build 21
+doc: bug-fixing 1.7: step 6 also checks whether the fix resolves a known deviation listed by the partner test project; if so, the report names it and the linked issue of the test project gets a comment (its tagged test fails and is updated there).
+
 ## Version: 0.5.0 build 20
 feat: new skill drawio-diagrams (version 1.0): draw.io diagrams of Markdown documents; preliminaries (the VS Code extension Draw.io Integration hediet.vscode-drawio must be installed, how to check it, the user installs it), the white background rectangle under the whole drawing (first cell after the default layer, default style, margin of 10 px, enlarged with the drawing) so that the exported PNG stays readable in a dark view, export of the PNG next to the source and its embedding in the document. To be extended.
 
